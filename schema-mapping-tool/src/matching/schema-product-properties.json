@@ -1,0 +1,657 @@
+[
+  {
+    "property": "name",
+    "path": "name",
+    "schemaOrgUri": "https://schema.org/name",
+    "expectedType": "Text",
+    "description": "The name of the product.",
+    "aliases": [
+      "title", "product_name", "item_name", "nom", "nombre", "name",
+      "heading", "product_title", "display_name", "full_name", "short_name"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "description",
+    "path": "description",
+    "schemaOrgUri": "https://schema.org/description",
+    "expectedType": "Text",
+    "description": "A description of the product.",
+    "aliases": [
+      "desc", "product_description", "long_description", "short_description",
+      "description_long", "description_short", "product_desc", "summary",
+      "overview", "details", "body_copy", "copy"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "image",
+    "path": "image",
+    "schemaOrgUri": "https://schema.org/image",
+    "expectedType": "URL",
+    "description": "An image of the product.",
+    "aliases": [
+      "image_url", "main_image", "primary_image", "photo", "thumbnail",
+      "img", "product_image", "image_link", "picture", "main_photo",
+      "hero_image", "product_photo"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "url",
+    "path": "url",
+    "schemaOrgUri": "https://schema.org/url",
+    "expectedType": "URL",
+    "description": "URL of the product page.",
+    "aliases": [
+      "product_url", "page_url", "link", "product_link", "canonical_url",
+      "permalink", "seo_url", "landing_page"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "identifier",
+    "path": "identifier",
+    "schemaOrgUri": "https://schema.org/identifier",
+    "expectedType": "Text",
+    "description": "A unique identifier for the product.",
+    "aliases": [
+      "id", "product_id", "item_id", "internal_id", "ref", "reference",
+      "product_reference", "catalog_ref", "article_number", "part_no"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "sameAs",
+    "path": "sameAs",
+    "schemaOrgUri": "https://schema.org/sameAs",
+    "expectedType": "URL",
+    "description": "URL of a reference web page that unambiguously indicates the item's identity.",
+    "aliases": [
+      "external_url", "same_as", "canonical", "equivalent_url",
+      "wikidata", "wikipedia_url"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "additionalType",
+    "path": "additionalType",
+    "schemaOrgUri": "https://schema.org/additionalType",
+    "expectedType": "URL",
+    "description": "An additional type for the item, typically from an external vocabulary.",
+    "aliases": [
+      "type", "product_type", "item_type", "additional_type",
+      "sub_type", "subtype", "product_subtype"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "sku",
+    "path": "sku",
+    "schemaOrgUri": "https://schema.org/sku",
+    "expectedType": "Text",
+    "description": "The Stock Keeping Unit (SKU) identifier for the product.",
+    "aliases": [
+      "sku", "product_sku", "article_number", "item_sku", "part_number",
+      "part_no", "product_code", "stock_keeping_unit", "item_number",
+      "vendor_code", "seller_sku", "merchant_sku"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "mpn",
+    "path": "mpn",
+    "schemaOrgUri": "https://schema.org/mpn",
+    "expectedType": "Text",
+    "description": "The Manufacturer Part Number (MPN) of the product.",
+    "aliases": [
+      "mpn", "manufacturer_part_number", "part_number", "model_number",
+      "item_number", "vendor_part_number", "mfr_part_no"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "gtin",
+    "path": "gtin",
+    "schemaOrgUri": "https://schema.org/gtin",
+    "expectedType": "Text",
+    "description": "A Global Trade Item Number (GTIN). GTINs identify trade items, including products and services.",
+    "aliases": [
+      "gtin", "global_trade_item_number", "barcode", "ean", "upc", "gtin_code"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "gtin8",
+    "path": "gtin8",
+    "schemaOrgUri": "https://schema.org/gtin8",
+    "expectedType": "Text",
+    "description": "The GTIN-8 code of the product.",
+    "aliases": [
+      "gtin8", "gtin_8", "ean8", "ean_8", "upc_8", "short_barcode"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "gtin12",
+    "path": "gtin12",
+    "schemaOrgUri": "https://schema.org/gtin12",
+    "expectedType": "Text",
+    "description": "The GTIN-12 (UPC) code of the product.",
+    "aliases": [
+      "gtin12", "gtin_12", "upc12", "upc", "upc_a",
+      "universal_product_code", "upc_code"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "gtin13",
+    "path": "gtin13",
+    "schemaOrgUri": "https://schema.org/gtin13",
+    "expectedType": "Text",
+    "description": "The GTIN-13 (EAN/ISBN-13) code of the product.",
+    "aliases": [
+      "gtin13", "gtin_13", "ean", "ean13", "ean_13", "barcode",
+      "ean_code", "product_ean", "european_article_number",
+      "ean_barcode", "product_barcode"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "gtin14",
+    "path": "gtin14",
+    "schemaOrgUri": "https://schema.org/gtin14",
+    "expectedType": "Text",
+    "description": "The GTIN-14 code of the product.",
+    "aliases": [
+      "gtin14", "gtin_14", "itf14", "itf_14",
+      "shipping_container_code", "case_code"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "productID",
+    "path": "productID",
+    "schemaOrgUri": "https://schema.org/productID",
+    "expectedType": "Text",
+    "description": "The product identifier, such as ISBN.",
+    "aliases": [
+      "product_id", "item_id", "catalog_id", "product_identifier",
+      "product_number", "catalogue_id", "catalog_number"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "brand",
+    "path": "brand",
+    "schemaOrgUri": "https://schema.org/brand",
+    "expectedType": "Brand",
+    "description": "The brand associated with the product.",
+    "aliases": [
+      "brand", "brand_name", "manufacturer_brand", "make", "trade_name",
+      "trademark", "marque", "marque_name", "brand_label"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "manufacturer",
+    "path": "manufacturer",
+    "schemaOrgUri": "https://schema.org/manufacturer",
+    "expectedType": "Organization",
+    "description": "The manufacturer of the product.",
+    "aliases": [
+      "manufacturer", "maker", "producer", "made_by", "vendor",
+      "supplier", "manufacturer_name", "fabricant", "hersteller", "factory"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "logo",
+    "path": "logo",
+    "schemaOrgUri": "https://schema.org/logo",
+    "expectedType": "URL",
+    "description": "An associated logo for the product or brand.",
+    "aliases": [
+      "logo", "brand_logo", "logo_url", "logo_image", "brand_image"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "offers.price",
+    "path": "offers.price",
+    "schemaOrgUri": "https://schema.org/price",
+    "expectedType": "Number",
+    "description": "The offer price of the product.",
+    "aliases": [
+      "price", "sale_price", "cost", "retail_price", "selling_price",
+      "unit_price", "product_price", "base_price", "regular_price",
+      "list_price", "msrp", "rrp", "prix", "preis"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.priceCurrency",
+    "path": "offers.priceCurrency",
+    "schemaOrgUri": "https://schema.org/priceCurrency",
+    "expectedType": "Text",
+    "description": "The currency of the price (ISO 4217 format).",
+    "aliases": [
+      "currency", "price_currency", "currency_code", "iso_currency", "devise"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.availability",
+    "path": "offers.availability",
+    "schemaOrgUri": "https://schema.org/availability",
+    "expectedType": "ItemAvailability",
+    "description": "The availability of the product (e.g. InStock, OutOfStock).",
+    "aliases": [
+      "availability", "stock_status", "in_stock", "available",
+      "inventory_status", "stock_availability", "disponibilite"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.url",
+    "path": "offers.url",
+    "schemaOrgUri": "https://schema.org/url",
+    "expectedType": "URL",
+    "description": "URL directly linking to the offer page.",
+    "aliases": [
+      "offer_url", "purchase_url", "buy_url", "product_url",
+      "shop_url", "buy_link"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.seller",
+    "path": "offers.seller",
+    "schemaOrgUri": "https://schema.org/seller",
+    "expectedType": "Organization",
+    "description": "The entity selling the product.",
+    "aliases": [
+      "seller", "vendor", "retailer", "shop", "store", "merchant", "vendeur"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.priceValidUntil",
+    "path": "offers.priceValidUntil",
+    "schemaOrgUri": "https://schema.org/priceValidUntil",
+    "expectedType": "Date",
+    "description": "The date after which the price is no longer available.",
+    "aliases": [
+      "price_valid_until", "offer_end_date", "promotion_end",
+      "sale_end_date", "price_expiry", "valid_to", "valid_until"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.itemCondition",
+    "path": "offers.itemCondition",
+    "schemaOrgUri": "https://schema.org/itemCondition",
+    "expectedType": "OfferItemCondition",
+    "description": "A predefined value representing the condition of the product.",
+    "aliases": [
+      "condition", "item_condition", "product_condition",
+      "new_used", "refurbished", "grade", "etat"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "offers.shippingDetails",
+    "path": "offers.shippingDetails",
+    "schemaOrgUri": "https://schema.org/shippingDetails",
+    "expectedType": "OfferShippingDetails",
+    "description": "Indicates information about the shipping of the offer.",
+    "aliases": [
+      "shipping", "delivery", "shipping_details", "shipping_info",
+      "delivery_info", "shipping_cost", "livraison", "versand"
+    ],
+    "impactLevel": "commercial",
+    "notes": ""
+  },
+  {
+    "property": "weight",
+    "path": "weight",
+    "schemaOrgUri": "https://schema.org/weight",
+    "expectedType": "QuantitativeValue",
+    "description": "The weight of the product.",
+    "aliases": [
+      "weight", "net_weight", "product_weight", "gross_weight",
+      "item_weight", "mass", "poids", "gewicht", "peso",
+      "netto_weight", "shipping_weight", "brutto_weight", "poids_net"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "height",
+    "path": "height",
+    "schemaOrgUri": "https://schema.org/height",
+    "expectedType": "QuantitativeValue",
+    "description": "The height of the product.",
+    "aliases": [
+      "height", "product_height", "item_height", "tall",
+      "hauteur", "hohe", "alto", "h", "dimension_height"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "width",
+    "path": "width",
+    "schemaOrgUri": "https://schema.org/width",
+    "expectedType": "QuantitativeValue",
+    "description": "The width of the product.",
+    "aliases": [
+      "width", "product_width", "item_width", "largeur",
+      "breite", "ancho", "w", "dimension_width"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "depth",
+    "path": "depth",
+    "schemaOrgUri": "https://schema.org/depth",
+    "expectedType": "QuantitativeValue",
+    "description": "The depth of the product.",
+    "aliases": [
+      "depth", "product_depth", "item_depth", "length",
+      "profondeur", "tiefe", "largo", "d", "dimension_depth", "longueur"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "color",
+    "path": "color",
+    "schemaOrgUri": "https://schema.org/color",
+    "expectedType": "Text",
+    "description": "The color of the product.",
+    "aliases": [
+      "color", "colour", "product_color", "item_color", "couleur",
+      "farbe", "color_name", "shade", "hue", "tint",
+      "finish_color", "main_color"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "material",
+    "path": "material",
+    "schemaOrgUri": "https://schema.org/material",
+    "expectedType": "Text",
+    "description": "A material that something is made from.",
+    "aliases": [
+      "material", "fabric", "composition", "product_material",
+      "material_type", "matiere", "werkstoff", "materia",
+      "fiber", "textile", "substrate"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "pattern",
+    "path": "pattern",
+    "schemaOrgUri": "https://schema.org/pattern",
+    "expectedType": "Text",
+    "description": "A pattern that something has, for example 'polka dot', 'striped', 'Canadian flag'.",
+    "aliases": [
+      "pattern", "design", "motif", "print", "product_pattern",
+      "textile_pattern", "surface_design"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "size",
+    "path": "size",
+    "schemaOrgUri": "https://schema.org/size",
+    "expectedType": "Text",
+    "description": "A standardized size of a product or creative work.",
+    "aliases": [
+      "size", "product_size", "clothing_size", "shoe_size", "taille",
+      "grosse", "dimension", "sizing", "dress_size", "fit", "size_label"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "funding",
+    "path": "funding",
+    "schemaOrgUri": "https://schema.org/funding",
+    "expectedType": "Grant",
+    "description": "A Grant that directly or indirectly provide funding or sponsorship for this item.",
+    "aliases": [
+      "funding", "funding_round", "investment", "crowdfunding", "financement"
+    ],
+    "impactLevel": "physical",
+    "notes": ""
+  },
+  {
+    "property": "category",
+    "path": "category",
+    "schemaOrgUri": "https://schema.org/category",
+    "expectedType": "Text",
+    "description": "A category for the product.",
+    "aliases": [
+      "category", "product_category", "categorie", "item_category",
+      "class", "product_class", "type", "classification",
+      "taxonomy", "google_category", "department"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "keywords",
+    "path": "keywords",
+    "schemaOrgUri": "https://schema.org/keywords",
+    "expectedType": "Text",
+    "description": "Keywords or tags used to describe this content.",
+    "aliases": [
+      "keywords", "tags", "search_terms", "meta_keywords",
+      "seo_keywords", "tag", "labels", "attributes_tags"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "countryOfOrigin",
+    "path": "countryOfOrigin",
+    "schemaOrgUri": "https://schema.org/countryOfOrigin",
+    "expectedType": "Country",
+    "description": "The country of origin of something, including products as well as creative works.",
+    "aliases": [
+      "country_of_origin", "made_in", "origin_country",
+      "manufacturing_country", "origin", "pays_origine",
+      "herkunftsland", "pais_origen"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "audience",
+    "path": "audience",
+    "schemaOrgUri": "https://schema.org/audience",
+    "expectedType": "Audience",
+    "description": "An intended audience, i.e. a group for whom something was created.",
+    "aliases": [
+      "audience", "target_audience", "customer_type", "age_group",
+      "gender", "target_group", "cible", "demographic"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "inProductGroupWithID",
+    "path": "inProductGroupWithID",
+    "schemaOrgUri": "https://schema.org/inProductGroupWithID",
+    "expectedType": "Text",
+    "description": "Indicates the ProductGroup that contains the product model.",
+    "aliases": [
+      "product_group", "product_group_id", "variant_group",
+      "group_id", "parent_id", "variant_group_id", "configurator_id"
+    ],
+    "impactLevel": "core",
+    "notes": ""
+  },
+  {
+    "property": "aggregateRating.ratingValue",
+    "path": "aggregateRating.ratingValue",
+    "schemaOrgUri": "https://schema.org/ratingValue",
+    "expectedType": "Number",
+    "description": "The rating for the content.",
+    "aliases": [
+      "rating", "average_rating", "star_rating", "review_score",
+      "rating_value", "note_moyenne", "bewertung", "avg_rating"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "aggregateRating.reviewCount",
+    "path": "aggregateRating.reviewCount",
+    "schemaOrgUri": "https://schema.org/reviewCount",
+    "expectedType": "Integer",
+    "description": "The count of total number of reviews.",
+    "aliases": [
+      "review_count", "number_of_reviews", "reviews",
+      "total_reviews", "rating_count", "reviews_total"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "review",
+    "path": "review",
+    "schemaOrgUri": "https://schema.org/review",
+    "expectedType": "Review",
+    "description": "A review of the product.",
+    "aliases": [
+      "review", "user_review", "customer_review", "testimonial", "critique"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "model",
+    "path": "model",
+    "schemaOrgUri": "https://schema.org/model",
+    "expectedType": "Text",
+    "description": "The model of the product (e.g. model number or product line name).",
+    "aliases": [
+      "model", "model_number", "model_name", "model_no", "product_model",
+      "model_id", "model_code", "product_version", "version"
+    ],
+    "impactLevel": "identity",
+    "notes": ""
+  },
+  {
+    "property": "subjectOf",
+    "path": "subjectOf",
+    "schemaOrgUri": "https://schema.org/subjectOf",
+    "expectedType": "CreativeWork",
+    "description": "A CreativeWork or Event about this Thing.",
+    "aliases": [
+      "subject_of", "article", "media", "content",
+      "brochure", "document", "datasheet", "technical_sheet"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "isRelatedTo",
+    "path": "isRelatedTo",
+    "schemaOrgUri": "https://schema.org/isRelatedTo",
+    "expectedType": "Product",
+    "description": "A pointer to another, somehow related product.",
+    "aliases": [
+      "related_products", "related_items", "cross_sell",
+      "related", "associated_products", "related_articles"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "isSimilarTo",
+    "path": "isSimilarTo",
+    "schemaOrgUri": "https://schema.org/isSimilarTo",
+    "expectedType": "Product",
+    "description": "A pointer to another, functionally similar product.",
+    "aliases": [
+      "similar_products", "similar_items", "upsell",
+      "similar", "comparable", "alternatives"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "isVariantOf",
+    "path": "isVariantOf",
+    "schemaOrgUri": "https://schema.org/isVariantOf",
+    "expectedType": "ProductModel",
+    "description": "A pointer to a base product from which this product is a variant.",
+    "aliases": [
+      "parent_product", "base_product", "variant_of", "model",
+      "variant_parent", "configurator", "parent_model"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "hasVariant",
+    "path": "hasVariant",
+    "schemaOrgUri": "https://schema.org/hasVariant",
+    "expectedType": "Product",
+    "description": "Indicates a Product that is a member of this ProductGroup.",
+    "aliases": [
+      "variants", "product_variants", "child_products",
+      "variations", "options", "configurable_children"
+    ],
+    "impactLevel": "agentic",
+    "notes": ""
+  },
+  {
+    "property": "additionalProperty",
+    "path": "additionalProperty",
+    "schemaOrgUri": "https://schema.org/additionalProperty",
+    "expectedType": "PropertyValue",
+    "description": "A property-value pair representing an additional characteristic of the entity.",
+    "aliases": [
+      "feature", "spec", "specification", "attribute", "property",
+      "custom", "additional_property", "custom_attribute", "extra",
+      "metadata", "characteristic", "technical_spec", "tech_spec",
+      "propriete", "merkmal", "caracteristica"
+    ],
+    "impactLevel": "core",
+    "notes": "This is the schema.org escape hatch for any PIM attribute without a direct mapping. Use PropertyValue with name and value fields."
+  }
+]

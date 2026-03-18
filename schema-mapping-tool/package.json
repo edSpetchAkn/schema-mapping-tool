@@ -1,0 +1,19 @@
+{
+  "name": "schema-mapping-tool",
+  "version": "1.0.0",
+  "description": "Akeneo Custom Component — Schema.org Attribute Discovery & Mapping Tool",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
